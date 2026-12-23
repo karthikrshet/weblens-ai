@@ -4,7 +4,7 @@
 [![Tests](https://img.shields.io/badge/tests-21%2F21%20passing-brightgreen.svg)]()
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)]()
 [![Next.js](https://img.shields.io/badge/next.js-14-black.svg)]()
-[![License](https://img.shields.io/badge/license-MIT-green.svg)]()
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Give WebLens AI any public website URL. It autonomously investigates the site, classifies its domain, extracts structured intelligence, indexes content into a hybrid RAG engine, and lets you explore deeper through grounded, multi-turn follow-up conversations with source citations.
 
