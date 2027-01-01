@@ -1,9 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 import { conversationStore, websiteStore, ingestWebsite } from "@/lib/serverless-engine";
 
-export async function POST(req: NextRequest, { params }: { params: { id: string } }) {
+export async function POST(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   try {
-    const conversationId = params.id;
+    const { id: conversationId } = await params;
     const body = await req.json();
     const question = body.content?.trim();
 

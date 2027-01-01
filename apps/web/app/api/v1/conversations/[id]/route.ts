@@ -1,9 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 import { conversationStore, websiteStore, ConversationEntity, ingestWebsite } from "@/lib/serverless-engine";
 
-export async function GET(req: NextRequest, { params }: { params: { id: string } }) {
+export async function GET(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   try {
-    const conversationId = params.id;
+    const { id: conversationId } = await params;
 
     const customBackend = process.env.BACKEND_API_URL;
     if (customBackend) {

@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { websiteStore } from "@/lib/serverless-engine";
 
-export async function GET(req: NextRequest, { params }: { params: { id: string } }) {
-  const { id } = params;
+export async function GET(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
 
   const customBackend = process.env.BACKEND_API_URL;
   if (customBackend) {
